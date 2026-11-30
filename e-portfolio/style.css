@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #D9FFDD;
+  color: #000000;
+  font-family: Arial, sans-serif;
+}
+
+/* Black and White Top Navigation Bar */
+.nav-bar {
+  background-color: #D9FFDD;
+  border-bottom: 2px solid #000000;
+  text-align: center;
+  padding: 15px 10px;
+}
+
+.nav-btn {
+  background-color: #D9FFDD;
+  color: #000000;
+  border: 1px solid #000000;
+  padding: 10px 16px;
+  margin: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-btn:hover {
+  background-color: #D9FFDD;
+  color: #000000;
+}
+
+/* Active Tab Inverted to Black Background with White Text */
+.nav-btn.active {
+  background-color: #D9FFDD;
+  color: #000000;
+}
+
+/* Centered Container for Each Graphic */
+.tab-content {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+  text-align: center;
+}
+
+/* Styling Once You Add Your Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #000000;
+}
